@@ -8,15 +8,15 @@
 | Brand | WESEE |
 | Website | http://wesee.ro/ |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2026-12-27 |
+| LastScraped | 2026-12-28 |
 
 ## Jobs (1)
 
 ### Project Manager
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/zldsXcWsRm](https://electrogrup.applytojob.com/apply/jobs/details/zldsXcWsRm)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/Nn5bl5AJ3e](https://electrogrup.applytojob.com/apply/jobs/details/Nn5bl5AJ3e)
 - **Location**: Constanta
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-27T12:15:58Z_
+_Generated at 2026-12-28T14:58:45Z_
